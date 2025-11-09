@@ -1,4 +1,4 @@
-# Planner
+# Plan Manager
 ```meta-bind-js-view
 {global_metadata/planner#selections} as options0
 {selection} as selection
