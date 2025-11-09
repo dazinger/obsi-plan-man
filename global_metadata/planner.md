@@ -1,0 +1,12 @@
+---
+selections:
+  - Show Positive Habits List
+  - Show Negative Habits List
+  - Show Tasks List
+  - Show Prioritized Tasks List
+  - Show Chores List
+  - Show Priorities List
+  - Show Weekly Questions
+  - Show Daily Questions
+  - Show More Than One
+---
